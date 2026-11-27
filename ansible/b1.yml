@@ -1,6 +1,10 @@
 - hosts: hyb
   become: true
   tasks:
+    - name: Update apt list
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
     - name: Install tree
       ansible.builtin.apt:
         name: tree
