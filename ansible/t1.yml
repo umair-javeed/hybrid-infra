@@ -1,0 +1,6 @@
+- hosts: hyb
+  tasks:
+    - name: Make test folder
+      ansible.builtin.file:
+       path: /tmp/hyb-test
+       state: directory
