@@ -1,2 +1,2 @@
 [hyb]
-localhost ansible_connection=local
+localhost ansible_connection=local ansible_become_exe=sudo.ws
