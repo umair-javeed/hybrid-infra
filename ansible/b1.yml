@@ -21,3 +21,7 @@
         rule: allow
         port: '22'
         proto: tcp
+    - name: Enable firewall
+      community.general.ufw:
+        state: enabled
+        policy: deny
