@@ -25,3 +25,6 @@
       community.general.ufw:
         state: enabled
         policy: deny
+    - name: Upgrade packages
+      ansible.builtin.apt:
+        upgrade: safe
