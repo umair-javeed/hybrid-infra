@@ -5,7 +5,10 @@
       ansible.builtin.apt:
         update_cache: true
         cache_valid_time: 3600
-    - name: Install tree
+    - name: Install tools
       ansible.builtin.apt:
-        name: tree
+        name:
+          - tree
+          - curl
+          - htop
         state: present
