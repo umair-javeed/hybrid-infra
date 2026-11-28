@@ -15,7 +15,7 @@ Show how a small business can run a physical-style server and the cloud together
 ## Status
 - [x] Ubuntu Server VM built, SSH access working
 - [x] Git repo and workflow
-- [ ] Ansible baseline
+- [x] Ansible baseline
 - [ ] AWS side (Terraform)
 - [ ] Monitoring and alerts
 - [ ] Failure drills and runbooks
